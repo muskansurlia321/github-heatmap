@@ -1,30 +1,3 @@
-// import React from "react";
-
-// const StatsCards = ({ stats }) => {
-//   if (!stats) return null;
-
-//   return (
-//     <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 my-6">
-//       <div className="bg-white/10 p-4 rounded-xl">
-//         <p className="text-sm text-gray-400">Total commits</p>
-//         <p className="text-2xl font-bold">{stats.total}</p>
-//       </div>
-//       <div className="bg-white/10 p-4 rounded-xl">
-//         <p className="text-sm text-gray-400">Current streak</p>
-//         <p className="text-2xl font-bold">{stats.currentStreak} days</p>
-//       </div>
-//       <div className="bg-white/10 p-4 rounded-xl">
-//         <p className="text-sm text-gray-400">Most active day</p>
-//         <p className="text-2xl font-bold">
-//           {stats.mostActiveDay} ({stats.mostActiveCount} commits)
-//         </p>
-//       </div>
-//     </div>
-//   );
-// };
-
-// export default StatsCards;
-
 import React from "react";
 
 export default function StatsCards({ stats }) {
